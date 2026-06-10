@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameZone - Kho Lưu Trữ Game Đỉnh Cao</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1 class="logo">GAME<span>ZONE</span></h1>
+
+            <nav>
+                <ul>
+                    <li><a href="#home">Trang Chủ</a></li>
+                    <li><a href="#games">Danh Sách Game</a></li>
+                    <li><a href="#contact">Liên Hệ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Banner -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Khám Phá Thế Giới Game Đỉnh Cao</h2>
+            <p>Kho lưu trữ các tựa game nổi bật dành cho game thủ.</p>
+        </div>
+    </section>
+
+    <div class="info-box">
+
+      <input
+          type="text"
+          id="searchInput"
+          placeholder="Tìm game...">
+  
+      <p>Lượt truy cập: <span id="views"></span></p>
+  
+      <p>Thời gian:
+          <span id="clock"></span>
+      </p>
+  
+      <p>Tổng số game:
+          <span id="tongGame"></span>
+      </p>
+  
+      <p id="randomGame"></p>
+  
+  </div>
+  
+  <button id="topBtn">↑</button>
+
+    <!-- Danh sách game -->
+    <section id="games" class="games-section">
+
+        <div class="container">
+
+            <h2 class="section-title">
+                Các Tựa Game Nổi Bật
+            </h2>
+
+            <div class="game-grid">
+
+                <!-- Elden Ring -->
+                <a href="danhsach/eldenring.html" class="game-card">
+
+                    <div class="game-img">
+                        <img src="images/wallpapereldenring.jpg" alt="Elden Ring">
+                    </div>
+
+                    <div class="game-info">
+                        <h3>ELDEN RING - Shadow of the Erdtree Deluxe Edition GOTY</h3>
+
+                        <div class="tags">
+                            <span class="tag">Nhập Vai</span>
+                            <span class="tag">Souls-like</span>
+                            <span class="tag">Thế Giới Mở</span>
+                        </div>
+
+                        <p>
+                            Khám phá Lands Between và trở thành Elden Lord.
+                        </p>
+                    </div>
+
+                </a>
+
+                <!-- Forza -->
+                <a href="danhsach/forza.html" class="game-card">
+
+                    <div class="game-img">
+                        <img src="images/thumbnail6.jpg" alt="Forza Horizon 6">
+                    </div>
+
+                    <div class="game-info">
+                        <h3>Forza Horizon 6</h3>
+
+                        <div class="tags">
+                            <span class="tag">Đua Xe</span>
+                            <span class="tag">Thế Giới Mở</span>
+                        </div>
+
+                        <p>
+                            Chinh phục những cung đường tuyệt đẹp tại Nhật Bản.
+                        </p>
+                    </div>
+
+                </a>
+
+                <!-- Resident Evil -->
+                <a href="danhsach/residents.html" class="game-card">
+
+                    <div class="game-img">
+                        <img src="images/thumbnailresident.jpg" alt="Resident Evil">
+                    </div>
+
+                    <div class="game-info">
+                        <h3>Resident Evil Requiem</h3>
+
+                        <div class="tags">
+                            <span class="tag">Kinh Dị</span>
+                            <span class="tag">Sinh Tồn</span>
+                        </div>
+
+                        <p>
+                            Trải nghiệm nỗi kinh hoàng trong phần mới nhất của Resident Evil.
+                        </p>
+                    </div>
+
+                </a>
+
+                <!-- Assassin's Creed -->
+                <a href="danhsach/ass.html" class="game-card">
+
+                    <div class="game-img">
+                        <img src="images/thumbnailass.jpg" alt="Assassin's Creed">
+                    </div>
+
+                    <div class="game-info">
+                        <h3>Assassin's Creed Syndicate</h3>
+
+                        <div class="tags">
+                            <span class="tag">Hành Động</span>
+                            <span class="tag">Phiêu Lưu</span>
+                        </div>
+
+                        <p>
+                            Chiến đấu giành quyền kiểm soát London thời Victoria.
+                        </p>
+                    </div>
+
+                </a>
+
+                <!-- DMC 5 -->
+                <a href="danhsach/dmc.html" class="game-card">
+
+                    <div class="game-img">
+                        <img src="images/thumbnaildmc.jpg" alt="Devil May Cry 5">
+                    </div>
+
+                    <div class="game-info">
+                        <h3>Devil May Cry 5</h3>
+
+                        <div class="tags">
+                            <span class="tag">Hack & Slash</span>
+                            <span class="tag">Hành Động</span>
+                        </div>
+
+                        <p>
+                            Cùng Dante, Nero và V tiêu diệt quỷ dữ.
+                        </p>
+                    </div>
+
+                </a>
+
+                <!-- Sekiro -->
+                <a href="danhsach/sekiro.html" class="game-card">
+
+                    <div class="game-img">
+                        <img src="images/thumbnailsekiro.jpg" alt="Sekiro">
+                    </div>
+
+                    <div class="game-info">
+                        <h3>Sekiro: Shadows Die Twice</h3>
+
+                        <div class="tags">
+                            <span class="tag">Souls-like</span>
+                            <span class="tag">Kiếm Thuật</span>
+                        </div>
+
+                        <p>
+                            Hóa thân thành Sói Một Tay và chinh phục thử thách khắc nghiệt.
+                        </p>
+                    </div>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>
+            © 2026 GameZone. Tất cả các quyền được bảo lưu.
+        </p>
+    </footer>
+
+    <script src="main.js"></script>
+
+</body>
+</html>
